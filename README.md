@@ -1,2 +1,2 @@
-# MEDICAL-LABORTORY-DATA
+# MEDICAL-LABORATORY-DATA
 Analysis of Laboratory Dataset
